@@ -1,0 +1,6373 @@
+[
+  {
+    "p": {
+      "start": {
+        "identity": 0,
+        "labels": [
+          "Asset",
+          "Enterprise"
+        ],
+        "properties": {
+          "assetId": "ACME_Company",
+          "name": "ACME Company",
+          "assetLevel": "Enterprise",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:0"
+      },
+      "end": {
+        "identity": 1,
+        "labels": [
+          "Asset",
+          "Site"
+        ],
+        "properties": {
+          "assetId": "Plant_1",
+          "name": "Plant_1",
+          "assetLevel": "Site",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:1"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 0,
+            "labels": [
+              "Asset",
+              "Enterprise"
+            ],
+            "properties": {
+              "assetId": "ACME_Company",
+              "name": "ACME Company",
+              "assetLevel": "Enterprise",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:0"
+          },
+          "relationship": {
+            "identity": 0,
+            "start": 0,
+            "end": 1,
+            "type": "CONTAINS",
+            "properties": {
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 55,
+                "nanosecond": 941000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:0",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:0",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:1"
+          },
+          "end": {
+            "identity": 1,
+            "labels": [
+              "Asset",
+              "Site"
+            ],
+            "properties": {
+              "assetId": "Plant_1",
+              "name": "Plant_1",
+              "assetLevel": "Site",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:1"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 1,
+        "labels": [
+          "Asset",
+          "Site"
+        ],
+        "properties": {
+          "assetId": "Plant_1",
+          "name": "Plant_1",
+          "assetLevel": "Site",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:1"
+      },
+      "end": {
+        "identity": 2,
+        "labels": [
+          "Asset",
+          "Area"
+        ],
+        "properties": {
+          "assetId": "Line_1",
+          "name": "Line_1",
+          "assetLevel": "Area",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:2"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 1,
+            "labels": [
+              "Asset",
+              "Site"
+            ],
+            "properties": {
+              "assetId": "Plant_1",
+              "name": "Plant_1",
+              "assetLevel": "Site",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:1"
+          },
+          "relationship": {
+            "identity": 1,
+            "start": 1,
+            "end": 2,
+            "type": "CONTAINS",
+            "properties": {
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 55,
+                "nanosecond": 941000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:1",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:1",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:2"
+          },
+          "end": {
+            "identity": 2,
+            "labels": [
+              "Asset",
+              "Area"
+            ],
+            "properties": {
+              "assetId": "Line_1",
+              "name": "Line_1",
+              "assetLevel": "Area",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:2"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 2,
+        "labels": [
+          "Asset",
+          "Area"
+        ],
+        "properties": {
+          "assetId": "Line_1",
+          "name": "Line_1",
+          "assetLevel": "Area",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:2"
+      },
+      "end": {
+        "identity": 3,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_1-001",
+          "assetId": "Pump_1",
+          "name": "Pump_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 2,
+            "labels": [
+              "Asset",
+              "Area"
+            ],
+            "properties": {
+              "assetId": "Line_1",
+              "name": "Line_1",
+              "assetLevel": "Area",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:2"
+          },
+          "relationship": {
+            "identity": 2,
+            "start": 2,
+            "end": 3,
+            "type": "CONTAINS",
+            "properties": {
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 55,
+                "nanosecond": 941000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:2",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:2",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+          },
+          "end": {
+            "identity": 3,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_1-001",
+              "assetId": "Pump_1",
+              "name": "Pump_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 2,
+        "labels": [
+          "Asset",
+          "Area"
+        ],
+        "properties": {
+          "assetId": "Line_1",
+          "name": "Line_1",
+          "assetLevel": "Area",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:2"
+      },
+      "end": {
+        "identity": 4,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_2-001",
+          "assetId": "Pump_2",
+          "name": "Pump_2",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 2,
+            "labels": [
+              "Asset",
+              "Area"
+            ],
+            "properties": {
+              "assetId": "Line_1",
+              "name": "Line_1",
+              "assetLevel": "Area",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:2"
+          },
+          "relationship": {
+            "identity": 3,
+            "start": 2,
+            "end": 4,
+            "type": "CONTAINS",
+            "properties": {
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 55,
+                "nanosecond": 941000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:3",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:2",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+          },
+          "end": {
+            "identity": 4,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_2-001",
+              "assetId": "Pump_2",
+              "name": "Pump_2",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 2,
+        "labels": [
+          "Asset",
+          "Area"
+        ],
+        "properties": {
+          "assetId": "Line_1",
+          "name": "Line_1",
+          "assetLevel": "Area",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:2"
+      },
+      "end": {
+        "identity": 5,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-WIND-001",
+          "assetId": "Wind_Turbine_1",
+          "name": "Wind_Turbine_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "WindTurbine",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 2,
+            "labels": [
+              "Asset",
+              "Area"
+            ],
+            "properties": {
+              "assetId": "Line_1",
+              "name": "Line_1",
+              "assetLevel": "Area",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:2"
+          },
+          "relationship": {
+            "identity": 4,
+            "start": 2,
+            "end": 5,
+            "type": "CONTAINS",
+            "properties": {
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 55,
+                "nanosecond": 941000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:4",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:2",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+          },
+          "end": {
+            "identity": 5,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-WIND-001",
+              "assetId": "Wind_Turbine_1",
+              "name": "Wind_Turbine_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "WindTurbine",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 3,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_1-001",
+          "assetId": "Pump_1",
+          "name": "Pump_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+      },
+      "end": {
+        "identity": 6,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "degC",
+          "datatype": "double",
+          "name": "Temperature",
+          "telemetryTag": "temperature",
+          "id": "Pump_1:Temperature",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:6"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 3,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_1-001",
+              "assetId": "Pump_1",
+              "name": "Pump_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+          },
+          "relationship": {
+            "identity": 5,
+            "start": 3,
+            "end": 6,
+            "type": "HAS_MEASURE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:5",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:6"
+          },
+          "end": {
+            "identity": 6,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "degC",
+              "datatype": "double",
+              "name": "Temperature",
+              "telemetryTag": "temperature",
+              "id": "Pump_1:Temperature",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:6"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 3,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_1-001",
+          "assetId": "Pump_1",
+          "name": "Pump_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+      },
+      "end": {
+        "identity": 7,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "bar",
+          "datatype": "double",
+          "name": "Pressure",
+          "telemetryTag": "pressure",
+          "id": "Pump_1:Pressure",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:7"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 3,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_1-001",
+              "assetId": "Pump_1",
+              "name": "Pump_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+          },
+          "relationship": {
+            "identity": 6,
+            "start": 3,
+            "end": 7,
+            "type": "HAS_MEASURE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:6",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:7"
+          },
+          "end": {
+            "identity": 7,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "bar",
+              "datatype": "double",
+              "name": "Pressure",
+              "telemetryTag": "pressure",
+              "id": "Pump_1:Pressure",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:7"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 3,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_1-001",
+          "assetId": "Pump_1",
+          "name": "Pump_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+      },
+      "end": {
+        "identity": 8,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "m3/h",
+          "datatype": "double",
+          "name": "FlowRate",
+          "telemetryTag": "flow_rate",
+          "id": "Pump_1:FlowRate",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:8"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 3,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_1-001",
+              "assetId": "Pump_1",
+              "name": "Pump_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+          },
+          "relationship": {
+            "identity": 7,
+            "start": 3,
+            "end": 8,
+            "type": "HAS_MEASURE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:7",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:8"
+          },
+          "end": {
+            "identity": 8,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "m3/h",
+              "datatype": "double",
+              "name": "FlowRate",
+              "telemetryTag": "flow_rate",
+              "id": "Pump_1:FlowRate",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:8"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 3,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_1-001",
+          "assetId": "Pump_1",
+          "name": "Pump_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+      },
+      "end": {
+        "identity": 9,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "rpm",
+          "datatype": "double",
+          "name": "RPM",
+          "telemetryTag": "rpm",
+          "id": "Pump_1:RPM",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:9"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 3,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_1-001",
+              "assetId": "Pump_1",
+              "name": "Pump_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+          },
+          "relationship": {
+            "identity": 8,
+            "start": 3,
+            "end": 9,
+            "type": "HAS_MEASURE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:8",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:9"
+          },
+          "end": {
+            "identity": 9,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "rpm",
+              "datatype": "double",
+              "name": "RPM",
+              "telemetryTag": "rpm",
+              "id": "Pump_1:RPM",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:9"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 3,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_1-001",
+          "assetId": "Pump_1",
+          "name": "Pump_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+      },
+      "end": {
+        "identity": 10,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "mm/s",
+          "datatype": "double",
+          "name": "Vibration",
+          "telemetryTag": "vibration",
+          "id": "Pump_1:Vibration",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:10"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 3,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_1-001",
+              "assetId": "Pump_1",
+              "name": "Pump_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+          },
+          "relationship": {
+            "identity": 9,
+            "start": 3,
+            "end": 10,
+            "type": "HAS_MEASURE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:9",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:10"
+          },
+          "end": {
+            "identity": 10,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "mm/s",
+              "datatype": "double",
+              "name": "Vibration",
+              "telemetryTag": "vibration",
+              "id": "Pump_1:Vibration",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:10"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 4,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_2-001",
+          "assetId": "Pump_2",
+          "name": "Pump_2",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+      },
+      "end": {
+        "identity": 11,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "degC",
+          "datatype": "double",
+          "name": "Temperature",
+          "telemetryTag": "temperature",
+          "id": "Pump_2:Temperature",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:11"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 4,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_2-001",
+              "assetId": "Pump_2",
+              "name": "Pump_2",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+          },
+          "relationship": {
+            "identity": 10,
+            "start": 4,
+            "end": 11,
+            "type": "HAS_MEASURE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:10",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:11"
+          },
+          "end": {
+            "identity": 11,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "degC",
+              "datatype": "double",
+              "name": "Temperature",
+              "telemetryTag": "temperature",
+              "id": "Pump_2:Temperature",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:11"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 4,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_2-001",
+          "assetId": "Pump_2",
+          "name": "Pump_2",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+      },
+      "end": {
+        "identity": 12,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "bar",
+          "datatype": "double",
+          "name": "Pressure",
+          "telemetryTag": "pressure",
+          "id": "Pump_2:Pressure",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:12"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 4,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_2-001",
+              "assetId": "Pump_2",
+              "name": "Pump_2",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+          },
+          "relationship": {
+            "identity": 11,
+            "start": 4,
+            "end": 12,
+            "type": "HAS_MEASURE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:11",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:12"
+          },
+          "end": {
+            "identity": 12,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "bar",
+              "datatype": "double",
+              "name": "Pressure",
+              "telemetryTag": "pressure",
+              "id": "Pump_2:Pressure",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:12"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 4,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_2-001",
+          "assetId": "Pump_2",
+          "name": "Pump_2",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+      },
+      "end": {
+        "identity": 13,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "m3/h",
+          "datatype": "double",
+          "name": "FlowRate",
+          "telemetryTag": "flow_rate",
+          "id": "Pump_2:FlowRate",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:13"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 4,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_2-001",
+              "assetId": "Pump_2",
+              "name": "Pump_2",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+          },
+          "relationship": {
+            "identity": 12,
+            "start": 4,
+            "end": 13,
+            "type": "HAS_MEASURE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:12",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:13"
+          },
+          "end": {
+            "identity": 13,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "m3/h",
+              "datatype": "double",
+              "name": "FlowRate",
+              "telemetryTag": "flow_rate",
+              "id": "Pump_2:FlowRate",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:13"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 4,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_2-001",
+          "assetId": "Pump_2",
+          "name": "Pump_2",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+      },
+      "end": {
+        "identity": 14,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "rpm",
+          "datatype": "double",
+          "name": "RPM",
+          "telemetryTag": "rpm",
+          "id": "Pump_2:RPM",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:14"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 4,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_2-001",
+              "assetId": "Pump_2",
+              "name": "Pump_2",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+          },
+          "relationship": {
+            "identity": 13,
+            "start": 4,
+            "end": 14,
+            "type": "HAS_MEASURE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:13",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:14"
+          },
+          "end": {
+            "identity": 14,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "rpm",
+              "datatype": "double",
+              "name": "RPM",
+              "telemetryTag": "rpm",
+              "id": "Pump_2:RPM",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:14"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 4,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_2-001",
+          "assetId": "Pump_2",
+          "name": "Pump_2",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+      },
+      "end": {
+        "identity": 15,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "mm/s",
+          "datatype": "double",
+          "name": "Vibration",
+          "telemetryTag": "vibration",
+          "id": "Pump_2:Vibration",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:15"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 4,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_2-001",
+              "assetId": "Pump_2",
+              "name": "Pump_2",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+          },
+          "relationship": {
+            "identity": 14,
+            "start": 4,
+            "end": 15,
+            "type": "HAS_MEASURE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:14",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:15"
+          },
+          "end": {
+            "identity": 15,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "mm/s",
+              "datatype": "double",
+              "name": "Vibration",
+              "telemetryTag": "vibration",
+              "id": "Pump_2:Vibration",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:15"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 5,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-WIND-001",
+          "assetId": "Wind_Turbine_1",
+          "name": "Wind_Turbine_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "WindTurbine",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+      },
+      "end": {
+        "identity": 16,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "kW",
+          "datatype": "double",
+          "name": "GeneratedPower",
+          "telemetryTag": "generated_power",
+          "id": "Wind_Turbine_1:GeneratedPower",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:16"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 5,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-WIND-001",
+              "assetId": "Wind_Turbine_1",
+              "name": "Wind_Turbine_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "WindTurbine",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+          },
+          "relationship": {
+            "identity": 15,
+            "start": 5,
+            "end": 16,
+            "type": "HAS_MEASURE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:15",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:16"
+          },
+          "end": {
+            "identity": 16,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "kW",
+              "datatype": "double",
+              "name": "GeneratedPower",
+              "telemetryTag": "generated_power",
+              "id": "Wind_Turbine_1:GeneratedPower",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:16"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 5,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-WIND-001",
+          "assetId": "Wind_Turbine_1",
+          "name": "Wind_Turbine_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "WindTurbine",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+      },
+      "end": {
+        "identity": 17,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "rpm",
+          "datatype": "double",
+          "name": "Speed",
+          "telemetryTag": "speed",
+          "id": "Wind_Turbine_1:Speed",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:17"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 5,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-WIND-001",
+              "assetId": "Wind_Turbine_1",
+              "name": "Wind_Turbine_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "WindTurbine",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+          },
+          "relationship": {
+            "identity": 16,
+            "start": 5,
+            "end": 17,
+            "type": "HAS_MEASURE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:16",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:17"
+          },
+          "end": {
+            "identity": 17,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "rpm",
+              "datatype": "double",
+              "name": "Speed",
+              "telemetryTag": "speed",
+              "id": "Wind_Turbine_1:Speed",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:17"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 5,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-WIND-001",
+          "assetId": "Wind_Turbine_1",
+          "name": "Wind_Turbine_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "WindTurbine",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+      },
+      "end": {
+        "identity": 18,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "m/s",
+          "datatype": "double",
+          "name": "WindSpeed",
+          "telemetryTag": "wind_speed",
+          "id": "Wind_Turbine_1:WindSpeed",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:18"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 5,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-WIND-001",
+              "assetId": "Wind_Turbine_1",
+              "name": "Wind_Turbine_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "WindTurbine",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+          },
+          "relationship": {
+            "identity": 17,
+            "start": 5,
+            "end": 18,
+            "type": "HAS_MEASURE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:17",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:18"
+          },
+          "end": {
+            "identity": 18,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "m/s",
+              "datatype": "double",
+              "name": "WindSpeed",
+              "telemetryTag": "wind_speed",
+              "id": "Wind_Turbine_1:WindSpeed",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:18"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 5,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-WIND-001",
+          "assetId": "Wind_Turbine_1",
+          "name": "Wind_Turbine_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "WindTurbine",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+      },
+      "end": {
+        "identity": 19,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "mm/s",
+          "datatype": "double",
+          "name": "Vibration",
+          "telemetryTag": "vibration",
+          "id": "Wind_Turbine_1:Vibration",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:19"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 5,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-WIND-001",
+              "assetId": "Wind_Turbine_1",
+              "name": "Wind_Turbine_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "WindTurbine",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+          },
+          "relationship": {
+            "identity": 18,
+            "start": 5,
+            "end": 19,
+            "type": "HAS_MEASURE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:18",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:19"
+          },
+          "end": {
+            "identity": 19,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "mm/s",
+              "datatype": "double",
+              "name": "Vibration",
+              "telemetryTag": "vibration",
+              "id": "Wind_Turbine_1:Vibration",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:19"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 5,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-WIND-001",
+          "assetId": "Wind_Turbine_1",
+          "name": "Wind_Turbine_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "WindTurbine",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+      },
+      "end": {
+        "identity": 20,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "%",
+          "datatype": "double",
+          "name": "OilLevel",
+          "telemetryTag": "oil_level",
+          "id": "Wind_Turbine_1:OilLevel",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:20"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 5,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-WIND-001",
+              "assetId": "Wind_Turbine_1",
+              "name": "Wind_Turbine_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "WindTurbine",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+          },
+          "relationship": {
+            "identity": 19,
+            "start": 5,
+            "end": 20,
+            "type": "HAS_MEASURE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:19",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:20"
+          },
+          "end": {
+            "identity": 20,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "%",
+              "datatype": "double",
+              "name": "OilLevel",
+              "telemetryTag": "oil_level",
+              "id": "Wind_Turbine_1:OilLevel",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:20"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 3,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_1-001",
+          "assetId": "Pump_1",
+          "name": "Pump_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+      },
+      "end": {
+        "identity": 21,
+        "labels": [
+          "OperationalRule"
+        ],
+        "properties": {
+          "unit": "bar",
+          "name": "LowPressure",
+          "id": "Pump_1:LowPressure",
+          "value": 1.0,
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 57,
+            "nanosecond": 134000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:21"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 3,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_1-001",
+              "assetId": "Pump_1",
+              "name": "Pump_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+          },
+          "relationship": {
+            "identity": 20,
+            "start": 3,
+            "end": 21,
+            "type": "HAS_RULE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:20",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:21"
+          },
+          "end": {
+            "identity": 21,
+            "labels": [
+              "OperationalRule"
+            ],
+            "properties": {
+              "unit": "bar",
+              "name": "LowPressure",
+              "id": "Pump_1:LowPressure",
+              "value": 1.0,
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 57,
+                "nanosecond": 134000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:21"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 3,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_1-001",
+          "assetId": "Pump_1",
+          "name": "Pump_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+      },
+      "end": {
+        "identity": 22,
+        "labels": [
+          "OperationalRule"
+        ],
+        "properties": {
+          "unit": "bar",
+          "name": "HighPressure",
+          "id": "Pump_1:HighPressure",
+          "value": 4.0,
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 57,
+            "nanosecond": 134000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:22"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 3,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_1-001",
+              "assetId": "Pump_1",
+              "name": "Pump_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+          },
+          "relationship": {
+            "identity": 21,
+            "start": 3,
+            "end": 22,
+            "type": "HAS_RULE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:21",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:22"
+          },
+          "end": {
+            "identity": 22,
+            "labels": [
+              "OperationalRule"
+            ],
+            "properties": {
+              "unit": "bar",
+              "name": "HighPressure",
+              "id": "Pump_1:HighPressure",
+              "value": 4.0,
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 57,
+                "nanosecond": 134000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:22"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 4,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_2-001",
+          "assetId": "Pump_2",
+          "name": "Pump_2",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+      },
+      "end": {
+        "identity": 23,
+        "labels": [
+          "OperationalRule"
+        ],
+        "properties": {
+          "unit": "bar",
+          "name": "LowPressure",
+          "id": "Pump_2:LowPressure",
+          "value": 1.0,
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 57,
+            "nanosecond": 134000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:23"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 4,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_2-001",
+              "assetId": "Pump_2",
+              "name": "Pump_2",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+          },
+          "relationship": {
+            "identity": 22,
+            "start": 4,
+            "end": 23,
+            "type": "HAS_RULE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:22",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:23"
+          },
+          "end": {
+            "identity": 23,
+            "labels": [
+              "OperationalRule"
+            ],
+            "properties": {
+              "unit": "bar",
+              "name": "LowPressure",
+              "id": "Pump_2:LowPressure",
+              "value": 1.0,
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 57,
+                "nanosecond": 134000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:23"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 4,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_2-001",
+          "assetId": "Pump_2",
+          "name": "Pump_2",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+      },
+      "end": {
+        "identity": 24,
+        "labels": [
+          "OperationalRule"
+        ],
+        "properties": {
+          "unit": "bar",
+          "name": "HighPressure",
+          "id": "Pump_2:HighPressure",
+          "value": 4.0,
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 57,
+            "nanosecond": 134000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:24"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 4,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_2-001",
+              "assetId": "Pump_2",
+              "name": "Pump_2",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+          },
+          "relationship": {
+            "identity": 23,
+            "start": 4,
+            "end": 24,
+            "type": "HAS_RULE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:23",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:24"
+          },
+          "end": {
+            "identity": 24,
+            "labels": [
+              "OperationalRule"
+            ],
+            "properties": {
+              "unit": "bar",
+              "name": "HighPressure",
+              "id": "Pump_2:HighPressure",
+              "value": 4.0,
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 57,
+                "nanosecond": 134000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:24"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 5,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-WIND-001",
+          "assetId": "Wind_Turbine_1",
+          "name": "Wind_Turbine_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "WindTurbine",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+      },
+      "end": {
+        "identity": 25,
+        "labels": [
+          "OperationalRule"
+        ],
+        "properties": {
+          "unit": "m/s",
+          "name": "LowWindSpeed",
+          "id": "Wind_Turbine_1:LowWindSpeed",
+          "value": 3.0,
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 57,
+            "nanosecond": 134000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:25"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 5,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-WIND-001",
+              "assetId": "Wind_Turbine_1",
+              "name": "Wind_Turbine_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "WindTurbine",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+          },
+          "relationship": {
+            "identity": 24,
+            "start": 5,
+            "end": 25,
+            "type": "HAS_RULE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:24",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:25"
+          },
+          "end": {
+            "identity": 25,
+            "labels": [
+              "OperationalRule"
+            ],
+            "properties": {
+              "unit": "m/s",
+              "name": "LowWindSpeed",
+              "id": "Wind_Turbine_1:LowWindSpeed",
+              "value": 3.0,
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 57,
+                "nanosecond": 134000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:25"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 5,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-WIND-001",
+          "assetId": "Wind_Turbine_1",
+          "name": "Wind_Turbine_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "WindTurbine",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+      },
+      "end": {
+        "identity": 26,
+        "labels": [
+          "OperationalRule"
+        ],
+        "properties": {
+          "unit": "m/s",
+          "name": "HighWindSpeed",
+          "id": "Wind_Turbine_1:HighWindSpeed",
+          "value": 25.0,
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 57,
+            "nanosecond": 134000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:26"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 5,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-WIND-001",
+              "assetId": "Wind_Turbine_1",
+              "name": "Wind_Turbine_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "WindTurbine",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+          },
+          "relationship": {
+            "identity": 25,
+            "start": 5,
+            "end": 26,
+            "type": "HAS_RULE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:25",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:26"
+          },
+          "end": {
+            "identity": 26,
+            "labels": [
+              "OperationalRule"
+            ],
+            "properties": {
+              "unit": "m/s",
+              "name": "HighWindSpeed",
+              "id": "Wind_Turbine_1:HighWindSpeed",
+              "value": 25.0,
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 57,
+                "nanosecond": 134000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:26"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 3,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_1-001",
+          "assetId": "Pump_1",
+          "name": "Pump_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+      },
+      "end": {
+        "identity": 27,
+        "labels": [
+          "Maintenance"
+        ],
+        "properties": {
+          "maintenanceIntervalDays": 180,
+          "nextPlannedMaintenance": {
+            "year": 2027,
+            "month": 1,
+            "day": 15
+          },
+          "id": "Pump_1:maintenance",
+          "strategy": "Preventive",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 57,
+            "nanosecond": 565000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:27"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 3,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_1-001",
+              "assetId": "Pump_1",
+              "name": "Pump_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+          },
+          "relationship": {
+            "identity": 26,
+            "start": 3,
+            "end": 27,
+            "type": "HAS_MAINTENANCE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:26",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:27"
+          },
+          "end": {
+            "identity": 27,
+            "labels": [
+              "Maintenance"
+            ],
+            "properties": {
+              "maintenanceIntervalDays": 180,
+              "nextPlannedMaintenance": {
+                "year": 2027,
+                "month": 1,
+                "day": 15
+              },
+              "id": "Pump_1:maintenance",
+              "strategy": "Preventive",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 57,
+                "nanosecond": 565000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:27"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 4,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_2-001",
+          "assetId": "Pump_2",
+          "name": "Pump_2",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+      },
+      "end": {
+        "identity": 28,
+        "labels": [
+          "Maintenance"
+        ],
+        "properties": {
+          "maintenanceIntervalDays": 180,
+          "nextPlannedMaintenance": {
+            "year": 2027,
+            "month": 1,
+            "day": 15
+          },
+          "id": "Pump_2:maintenance",
+          "strategy": "Preventive",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 57,
+            "nanosecond": 565000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:28"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 4,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_2-001",
+              "assetId": "Pump_2",
+              "name": "Pump_2",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+          },
+          "relationship": {
+            "identity": 27,
+            "start": 4,
+            "end": 28,
+            "type": "HAS_MAINTENANCE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:27",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:28"
+          },
+          "end": {
+            "identity": 28,
+            "labels": [
+              "Maintenance"
+            ],
+            "properties": {
+              "maintenanceIntervalDays": 180,
+              "nextPlannedMaintenance": {
+                "year": 2027,
+                "month": 1,
+                "day": 15
+              },
+              "id": "Pump_2:maintenance",
+              "strategy": "Preventive",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 57,
+                "nanosecond": 565000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:28"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 5,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-WIND-001",
+          "assetId": "Wind_Turbine_1",
+          "name": "Wind_Turbine_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "WindTurbine",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+      },
+      "end": {
+        "identity": 29,
+        "labels": [
+          "Maintenance"
+        ],
+        "properties": {
+          "maintenanceIntervalDays": 180,
+          "nextPlannedMaintenance": {
+            "year": 2027,
+            "month": 1,
+            "day": 15
+          },
+          "id": "Wind_Turbine_1:maintenance",
+          "strategy": "Preventive",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 57,
+            "nanosecond": 565000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:29"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 5,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-WIND-001",
+              "assetId": "Wind_Turbine_1",
+              "name": "Wind_Turbine_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "WindTurbine",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+          },
+          "relationship": {
+            "identity": 28,
+            "start": 5,
+            "end": 29,
+            "type": "HAS_MAINTENANCE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:28",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:29"
+          },
+          "end": {
+            "identity": 29,
+            "labels": [
+              "Maintenance"
+            ],
+            "properties": {
+              "maintenanceIntervalDays": 180,
+              "nextPlannedMaintenance": {
+                "year": 2027,
+                "month": 1,
+                "day": 15
+              },
+              "id": "Wind_Turbine_1:maintenance",
+              "strategy": "Preventive",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 57,
+                "nanosecond": 565000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:29"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 3,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_1-001",
+          "assetId": "Pump_1",
+          "name": "Pump_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+      },
+      "end": {
+        "identity": 30,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "PhysicsBased",
+          "twinId": "DT_PUMP_1",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/pump_1",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 3,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_1-001",
+              "assetId": "Pump_1",
+              "name": "Pump_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+          },
+          "relationship": {
+            "identity": 29,
+            "start": 3,
+            "end": 30,
+            "type": "HAS_DIGITAL_TWIN",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:29",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30"
+          },
+          "end": {
+            "identity": 30,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "PhysicsBased",
+              "twinId": "DT_PUMP_1",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/pump_1",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 4,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_2-001",
+          "assetId": "Pump_2",
+          "name": "Pump_2",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+      },
+      "end": {
+        "identity": 31,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "PhysicsBased",
+          "twinId": "DT_PUMP_2",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/pump_2",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 4,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_2-001",
+              "assetId": "Pump_2",
+              "name": "Pump_2",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+          },
+          "relationship": {
+            "identity": 30,
+            "start": 4,
+            "end": 31,
+            "type": "HAS_DIGITAL_TWIN",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:30",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31"
+          },
+          "end": {
+            "identity": 31,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "PhysicsBased",
+              "twinId": "DT_PUMP_2",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/pump_2",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 5,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-WIND-001",
+          "assetId": "Wind_Turbine_1",
+          "name": "Wind_Turbine_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "WindTurbine",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+      },
+      "end": {
+        "identity": 32,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "HybridTwin",
+          "twinId": "DT_WIND_TURBINE_1",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/wind_turbine_1",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 5,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-WIND-001",
+              "assetId": "Wind_Turbine_1",
+              "name": "Wind_Turbine_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "WindTurbine",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+          },
+          "relationship": {
+            "identity": 31,
+            "start": 5,
+            "end": 32,
+            "type": "HAS_DIGITAL_TWIN",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:31",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32"
+          },
+          "end": {
+            "identity": 32,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "HybridTwin",
+              "twinId": "DT_WIND_TURBINE_1",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/wind_turbine_1",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 30,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "PhysicsBased",
+          "twinId": "DT_PUMP_1",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/pump_1",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30"
+      },
+      "end": {
+        "identity": 6,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "degC",
+          "datatype": "double",
+          "name": "Temperature",
+          "telemetryTag": "temperature",
+          "id": "Pump_1:Temperature",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:6"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 30,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "PhysicsBased",
+              "twinId": "DT_PUMP_1",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/pump_1",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30"
+          },
+          "relationship": {
+            "identity": 32,
+            "start": 30,
+            "end": 6,
+            "type": "PUBLISHES",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:32",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:6"
+          },
+          "end": {
+            "identity": 6,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "degC",
+              "datatype": "double",
+              "name": "Temperature",
+              "telemetryTag": "temperature",
+              "id": "Pump_1:Temperature",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:6"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 30,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "PhysicsBased",
+          "twinId": "DT_PUMP_1",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/pump_1",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30"
+      },
+      "end": {
+        "identity": 7,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "bar",
+          "datatype": "double",
+          "name": "Pressure",
+          "telemetryTag": "pressure",
+          "id": "Pump_1:Pressure",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:7"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 30,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "PhysicsBased",
+              "twinId": "DT_PUMP_1",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/pump_1",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30"
+          },
+          "relationship": {
+            "identity": 33,
+            "start": 30,
+            "end": 7,
+            "type": "PUBLISHES",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:33",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:7"
+          },
+          "end": {
+            "identity": 7,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "bar",
+              "datatype": "double",
+              "name": "Pressure",
+              "telemetryTag": "pressure",
+              "id": "Pump_1:Pressure",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:7"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 30,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "PhysicsBased",
+          "twinId": "DT_PUMP_1",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/pump_1",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30"
+      },
+      "end": {
+        "identity": 8,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "m3/h",
+          "datatype": "double",
+          "name": "FlowRate",
+          "telemetryTag": "flow_rate",
+          "id": "Pump_1:FlowRate",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:8"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 30,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "PhysicsBased",
+              "twinId": "DT_PUMP_1",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/pump_1",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30"
+          },
+          "relationship": {
+            "identity": 34,
+            "start": 30,
+            "end": 8,
+            "type": "PUBLISHES",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:34",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:8"
+          },
+          "end": {
+            "identity": 8,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "m3/h",
+              "datatype": "double",
+              "name": "FlowRate",
+              "telemetryTag": "flow_rate",
+              "id": "Pump_1:FlowRate",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:8"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 30,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "PhysicsBased",
+          "twinId": "DT_PUMP_1",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/pump_1",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30"
+      },
+      "end": {
+        "identity": 9,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "rpm",
+          "datatype": "double",
+          "name": "RPM",
+          "telemetryTag": "rpm",
+          "id": "Pump_1:RPM",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:9"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 30,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "PhysicsBased",
+              "twinId": "DT_PUMP_1",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/pump_1",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30"
+          },
+          "relationship": {
+            "identity": 35,
+            "start": 30,
+            "end": 9,
+            "type": "PUBLISHES",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:35",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:9"
+          },
+          "end": {
+            "identity": 9,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "rpm",
+              "datatype": "double",
+              "name": "RPM",
+              "telemetryTag": "rpm",
+              "id": "Pump_1:RPM",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:9"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 30,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "PhysicsBased",
+          "twinId": "DT_PUMP_1",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/pump_1",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30"
+      },
+      "end": {
+        "identity": 10,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "mm/s",
+          "datatype": "double",
+          "name": "Vibration",
+          "telemetryTag": "vibration",
+          "id": "Pump_1:Vibration",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:10"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 30,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "PhysicsBased",
+              "twinId": "DT_PUMP_1",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/pump_1",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30"
+          },
+          "relationship": {
+            "identity": 36,
+            "start": 30,
+            "end": 10,
+            "type": "PUBLISHES",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:36",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:30",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:10"
+          },
+          "end": {
+            "identity": 10,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "mm/s",
+              "datatype": "double",
+              "name": "Vibration",
+              "telemetryTag": "vibration",
+              "id": "Pump_1:Vibration",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:10"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 31,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "PhysicsBased",
+          "twinId": "DT_PUMP_2",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/pump_2",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31"
+      },
+      "end": {
+        "identity": 11,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "degC",
+          "datatype": "double",
+          "name": "Temperature",
+          "telemetryTag": "temperature",
+          "id": "Pump_2:Temperature",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:11"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 31,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "PhysicsBased",
+              "twinId": "DT_PUMP_2",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/pump_2",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31"
+          },
+          "relationship": {
+            "identity": 37,
+            "start": 31,
+            "end": 11,
+            "type": "PUBLISHES",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:37",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:11"
+          },
+          "end": {
+            "identity": 11,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "degC",
+              "datatype": "double",
+              "name": "Temperature",
+              "telemetryTag": "temperature",
+              "id": "Pump_2:Temperature",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:11"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 31,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "PhysicsBased",
+          "twinId": "DT_PUMP_2",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/pump_2",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31"
+      },
+      "end": {
+        "identity": 12,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "bar",
+          "datatype": "double",
+          "name": "Pressure",
+          "telemetryTag": "pressure",
+          "id": "Pump_2:Pressure",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:12"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 31,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "PhysicsBased",
+              "twinId": "DT_PUMP_2",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/pump_2",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31"
+          },
+          "relationship": {
+            "identity": 38,
+            "start": 31,
+            "end": 12,
+            "type": "PUBLISHES",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:38",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:12"
+          },
+          "end": {
+            "identity": 12,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "bar",
+              "datatype": "double",
+              "name": "Pressure",
+              "telemetryTag": "pressure",
+              "id": "Pump_2:Pressure",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:12"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 31,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "PhysicsBased",
+          "twinId": "DT_PUMP_2",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/pump_2",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31"
+      },
+      "end": {
+        "identity": 13,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "m3/h",
+          "datatype": "double",
+          "name": "FlowRate",
+          "telemetryTag": "flow_rate",
+          "id": "Pump_2:FlowRate",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:13"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 31,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "PhysicsBased",
+              "twinId": "DT_PUMP_2",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/pump_2",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31"
+          },
+          "relationship": {
+            "identity": 39,
+            "start": 31,
+            "end": 13,
+            "type": "PUBLISHES",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:39",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:13"
+          },
+          "end": {
+            "identity": 13,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "m3/h",
+              "datatype": "double",
+              "name": "FlowRate",
+              "telemetryTag": "flow_rate",
+              "id": "Pump_2:FlowRate",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:13"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 31,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "PhysicsBased",
+          "twinId": "DT_PUMP_2",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/pump_2",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31"
+      },
+      "end": {
+        "identity": 14,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "rpm",
+          "datatype": "double",
+          "name": "RPM",
+          "telemetryTag": "rpm",
+          "id": "Pump_2:RPM",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:14"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 31,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "PhysicsBased",
+              "twinId": "DT_PUMP_2",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/pump_2",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31"
+          },
+          "relationship": {
+            "identity": 40,
+            "start": 31,
+            "end": 14,
+            "type": "PUBLISHES",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:40",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:14"
+          },
+          "end": {
+            "identity": 14,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "rpm",
+              "datatype": "double",
+              "name": "RPM",
+              "telemetryTag": "rpm",
+              "id": "Pump_2:RPM",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:14"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 31,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "PhysicsBased",
+          "twinId": "DT_PUMP_2",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/pump_2",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31"
+      },
+      "end": {
+        "identity": 15,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "mm/s",
+          "datatype": "double",
+          "name": "Vibration",
+          "telemetryTag": "vibration",
+          "id": "Pump_2:Vibration",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:15"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 31,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "PhysicsBased",
+              "twinId": "DT_PUMP_2",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/pump_2",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31"
+          },
+          "relationship": {
+            "identity": 41,
+            "start": 31,
+            "end": 15,
+            "type": "PUBLISHES",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:41",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:31",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:15"
+          },
+          "end": {
+            "identity": 15,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "mm/s",
+              "datatype": "double",
+              "name": "Vibration",
+              "telemetryTag": "vibration",
+              "id": "Pump_2:Vibration",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:15"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 32,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "HybridTwin",
+          "twinId": "DT_WIND_TURBINE_1",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/wind_turbine_1",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32"
+      },
+      "end": {
+        "identity": 16,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "kW",
+          "datatype": "double",
+          "name": "GeneratedPower",
+          "telemetryTag": "generated_power",
+          "id": "Wind_Turbine_1:GeneratedPower",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:16"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 32,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "HybridTwin",
+              "twinId": "DT_WIND_TURBINE_1",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/wind_turbine_1",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32"
+          },
+          "relationship": {
+            "identity": 42,
+            "start": 32,
+            "end": 16,
+            "type": "PUBLISHES",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:42",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:16"
+          },
+          "end": {
+            "identity": 16,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "kW",
+              "datatype": "double",
+              "name": "GeneratedPower",
+              "telemetryTag": "generated_power",
+              "id": "Wind_Turbine_1:GeneratedPower",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:16"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 32,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "HybridTwin",
+          "twinId": "DT_WIND_TURBINE_1",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/wind_turbine_1",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32"
+      },
+      "end": {
+        "identity": 17,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "rpm",
+          "datatype": "double",
+          "name": "Speed",
+          "telemetryTag": "speed",
+          "id": "Wind_Turbine_1:Speed",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:17"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 32,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "HybridTwin",
+              "twinId": "DT_WIND_TURBINE_1",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/wind_turbine_1",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32"
+          },
+          "relationship": {
+            "identity": 43,
+            "start": 32,
+            "end": 17,
+            "type": "PUBLISHES",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:43",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:17"
+          },
+          "end": {
+            "identity": 17,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "rpm",
+              "datatype": "double",
+              "name": "Speed",
+              "telemetryTag": "speed",
+              "id": "Wind_Turbine_1:Speed",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:17"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 32,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "HybridTwin",
+          "twinId": "DT_WIND_TURBINE_1",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/wind_turbine_1",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32"
+      },
+      "end": {
+        "identity": 18,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "m/s",
+          "datatype": "double",
+          "name": "WindSpeed",
+          "telemetryTag": "wind_speed",
+          "id": "Wind_Turbine_1:WindSpeed",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:18"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 32,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "HybridTwin",
+              "twinId": "DT_WIND_TURBINE_1",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/wind_turbine_1",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32"
+          },
+          "relationship": {
+            "identity": 44,
+            "start": 32,
+            "end": 18,
+            "type": "PUBLISHES",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:44",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:18"
+          },
+          "end": {
+            "identity": 18,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "m/s",
+              "datatype": "double",
+              "name": "WindSpeed",
+              "telemetryTag": "wind_speed",
+              "id": "Wind_Turbine_1:WindSpeed",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:18"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 32,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "HybridTwin",
+          "twinId": "DT_WIND_TURBINE_1",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/wind_turbine_1",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32"
+      },
+      "end": {
+        "identity": 19,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "mm/s",
+          "datatype": "double",
+          "name": "Vibration",
+          "telemetryTag": "vibration",
+          "id": "Wind_Turbine_1:Vibration",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:19"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 32,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "HybridTwin",
+              "twinId": "DT_WIND_TURBINE_1",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/wind_turbine_1",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32"
+          },
+          "relationship": {
+            "identity": 45,
+            "start": 32,
+            "end": 19,
+            "type": "PUBLISHES",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:45",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:19"
+          },
+          "end": {
+            "identity": 19,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "mm/s",
+              "datatype": "double",
+              "name": "Vibration",
+              "telemetryTag": "vibration",
+              "id": "Wind_Turbine_1:Vibration",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:19"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 32,
+        "labels": [
+          "DigitalTwin"
+        ],
+        "properties": {
+          "twinType": "HybridTwin",
+          "twinId": "DT_WIND_TURBINE_1",
+          "twinVersion": "1.0",
+          "twinEndpoint": "http://twin-runtime:8080/wind_turbine_1",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 56000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32"
+      },
+      "end": {
+        "identity": 20,
+        "labels": [
+          "Measure"
+        ],
+        "properties": {
+          "unit": "%",
+          "datatype": "double",
+          "name": "OilLevel",
+          "telemetryTag": "oil_level",
+          "id": "Wind_Turbine_1:OilLevel",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 56,
+            "nanosecond": 805000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:20"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 32,
+            "labels": [
+              "DigitalTwin"
+            ],
+            "properties": {
+              "twinType": "HybridTwin",
+              "twinId": "DT_WIND_TURBINE_1",
+              "twinVersion": "1.0",
+              "twinEndpoint": "http://twin-runtime:8080/wind_turbine_1",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 56000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32"
+          },
+          "relationship": {
+            "identity": 46,
+            "start": 32,
+            "end": 20,
+            "type": "PUBLISHES",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:46",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:32",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:20"
+          },
+          "end": {
+            "identity": 20,
+            "labels": [
+              "Measure"
+            ],
+            "properties": {
+              "unit": "%",
+              "datatype": "double",
+              "name": "OilLevel",
+              "telemetryTag": "oil_level",
+              "id": "Wind_Turbine_1:OilLevel",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 56,
+                "nanosecond": 805000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:20"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 3,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_1-001",
+          "assetId": "Pump_1",
+          "name": "Pump_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+      },
+      "end": {
+        "identity": 33,
+        "labels": [
+          "Service"
+        ],
+        "properties": {
+          "serviceType": "LiveData",
+          "endpoint": "http://influxdb:8086",
+          "id": "Pump_1:LiveData",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 564000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:33"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 3,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_1-001",
+              "assetId": "Pump_1",
+              "name": "Pump_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+          },
+          "relationship": {
+            "identity": 47,
+            "start": 3,
+            "end": 33,
+            "type": "HAS_SERVICE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:47",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:33"
+          },
+          "end": {
+            "identity": 33,
+            "labels": [
+              "Service"
+            ],
+            "properties": {
+              "serviceType": "LiveData",
+              "endpoint": "http://influxdb:8086",
+              "id": "Pump_1:LiveData",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 564000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:33"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 3,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_1-001",
+          "assetId": "Pump_1",
+          "name": "Pump_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+      },
+      "end": {
+        "identity": 34,
+        "labels": [
+          "Service"
+        ],
+        "properties": {
+          "serviceType": "Simulation",
+          "endpoint": "http://twin-runtime:8080/pump_1",
+          "id": "Pump_1:Simulation",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 564000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:34"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 3,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_1-001",
+              "assetId": "Pump_1",
+              "name": "Pump_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3"
+          },
+          "relationship": {
+            "identity": 48,
+            "start": 3,
+            "end": 34,
+            "type": "HAS_SERVICE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:48",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:3",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:34"
+          },
+          "end": {
+            "identity": 34,
+            "labels": [
+              "Service"
+            ],
+            "properties": {
+              "serviceType": "Simulation",
+              "endpoint": "http://twin-runtime:8080/pump_1",
+              "id": "Pump_1:Simulation",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 564000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:34"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 4,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_2-001",
+          "assetId": "Pump_2",
+          "name": "Pump_2",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+      },
+      "end": {
+        "identity": 35,
+        "labels": [
+          "Service"
+        ],
+        "properties": {
+          "serviceType": "LiveData",
+          "endpoint": "http://influxdb:8086",
+          "id": "Pump_2:LiveData",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 564000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:35"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 4,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_2-001",
+              "assetId": "Pump_2",
+              "name": "Pump_2",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+          },
+          "relationship": {
+            "identity": 49,
+            "start": 4,
+            "end": 35,
+            "type": "HAS_SERVICE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:49",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:35"
+          },
+          "end": {
+            "identity": 35,
+            "labels": [
+              "Service"
+            ],
+            "properties": {
+              "serviceType": "LiveData",
+              "endpoint": "http://influxdb:8086",
+              "id": "Pump_2:LiveData",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 564000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:35"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 4,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-PUMP_2-001",
+          "assetId": "Pump_2",
+          "name": "Pump_2",
+          "assetLevel": "Equipment",
+          "equipmentType": "CentrifugalPump",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+      },
+      "end": {
+        "identity": 36,
+        "labels": [
+          "Service"
+        ],
+        "properties": {
+          "serviceType": "Simulation",
+          "endpoint": "http://twin-runtime:8080/pump_2",
+          "id": "Pump_2:Simulation",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 564000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:36"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 4,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-PUMP_2-001",
+              "assetId": "Pump_2",
+              "name": "Pump_2",
+              "assetLevel": "Equipment",
+              "equipmentType": "CentrifugalPump",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4"
+          },
+          "relationship": {
+            "identity": 50,
+            "start": 4,
+            "end": 36,
+            "type": "HAS_SERVICE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:50",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:4",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:36"
+          },
+          "end": {
+            "identity": 36,
+            "labels": [
+              "Service"
+            ],
+            "properties": {
+              "serviceType": "Simulation",
+              "endpoint": "http://twin-runtime:8080/pump_2",
+              "id": "Pump_2:Simulation",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 564000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:36"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 5,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-WIND-001",
+          "assetId": "Wind_Turbine_1",
+          "name": "Wind_Turbine_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "WindTurbine",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+      },
+      "end": {
+        "identity": 37,
+        "labels": [
+          "Service"
+        ],
+        "properties": {
+          "serviceType": "LiveData",
+          "endpoint": "http://influxdb:8086",
+          "id": "Wind_Turbine_1:LiveData",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 564000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:37"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 5,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-WIND-001",
+              "assetId": "Wind_Turbine_1",
+              "name": "Wind_Turbine_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "WindTurbine",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+          },
+          "relationship": {
+            "identity": 51,
+            "start": 5,
+            "end": 37,
+            "type": "HAS_SERVICE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:51",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:37"
+          },
+          "end": {
+            "identity": 37,
+            "labels": [
+              "Service"
+            ],
+            "properties": {
+              "serviceType": "LiveData",
+              "endpoint": "http://influxdb:8086",
+              "id": "Wind_Turbine_1:LiveData",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 564000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:37"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  },
+  {
+    "p": {
+      "start": {
+        "identity": 5,
+        "labels": [
+          "Asset",
+          "Equipment"
+        ],
+        "properties": {
+          "serialNumber": "ACME-WIND-001",
+          "assetId": "Wind_Turbine_1",
+          "name": "Wind_Turbine_1",
+          "assetLevel": "Equipment",
+          "equipmentType": "WindTurbine",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 52,
+            "nanosecond": 265000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+      },
+      "end": {
+        "identity": 38,
+        "labels": [
+          "Service"
+        ],
+        "properties": {
+          "serviceType": "Simulation",
+          "endpoint": "http://twin-runtime:8080/wind_turbine_1",
+          "id": "Wind_Turbine_1:Simulation",
+          "updatedAt": {
+            "year": 2026,
+            "month": 10,
+            "day": 7,
+            "hour": 18,
+            "minute": 23,
+            "second": 58,
+            "nanosecond": 564000000,
+            "timeZoneOffsetSeconds": 0,
+            "timeZoneId": null
+          }
+        },
+        "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:38"
+      },
+      "segments": [
+        {
+          "start": {
+            "identity": 5,
+            "labels": [
+              "Asset",
+              "Equipment"
+            ],
+            "properties": {
+              "serialNumber": "ACME-WIND-001",
+              "assetId": "Wind_Turbine_1",
+              "name": "Wind_Turbine_1",
+              "assetLevel": "Equipment",
+              "equipmentType": "WindTurbine",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 52,
+                "nanosecond": 265000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5"
+          },
+          "relationship": {
+            "identity": 52,
+            "start": 5,
+            "end": 38,
+            "type": "HAS_SERVICE",
+            "properties": {},
+            "elementId": "5:7c476914-58af-438b-ad54-12d341ae0354:52",
+            "startNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:5",
+            "endNodeElementId": "4:7c476914-58af-438b-ad54-12d341ae0354:38"
+          },
+          "end": {
+            "identity": 38,
+            "labels": [
+              "Service"
+            ],
+            "properties": {
+              "serviceType": "Simulation",
+              "endpoint": "http://twin-runtime:8080/wind_turbine_1",
+              "id": "Wind_Turbine_1:Simulation",
+              "updatedAt": {
+                "year": 2026,
+                "month": 10,
+                "day": 7,
+                "hour": 18,
+                "minute": 23,
+                "second": 58,
+                "nanosecond": 564000000,
+                "timeZoneOffsetSeconds": 0,
+                "timeZoneId": null
+              }
+            },
+            "elementId": "4:7c476914-58af-438b-ad54-12d341ae0354:38"
+          }
+        }
+      ],
+      "length": 1.0
+    }
+  }
+]

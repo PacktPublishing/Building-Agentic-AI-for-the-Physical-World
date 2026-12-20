@@ -1,0 +1,42 @@
+
+services:
+  # Servizio 1: Il simulatore del robot (ROS 2 + Gazebo)
+  robot_simulation:
+    build: .
+    container_name: ros2_gazebo_sim
+    network_mode: "host" # Cruciale affinché ROS 2 DDS comunichi nativamente senza configurare complessi bridge multicast
+    ipc: "host"
+    pid: "host"
+    environment:
+      - DISPLAY=:0
+      - QT_X11_NO_MITSHM=1
+      - XAUTHORITY=/tmp/.docker.xauth
+    volumes:
+      # Condivide la sessione grafica X11 dell'host per vedere l'interfaccia di Gazebo
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - /tmp/.docker.xauth:/tmp/.docker.xauth:rw
+      # Bind-mount opzionale per modificare il codice del robot in tempo reale
+      - ./src:/ros2_ws/src
+    restart: unless-stopped
+
+  # Servizio 2: L'interfaccia AI (ROS2 MCP Server)
+  mcp_server:
+    image: mcp/ros2:latest # Immagine ufficiale del catalogo MCP per ROS2
+    container_name: ros2_mcp_gateway
+    network_mode: "host" # Permette all'MCP di "vedere" istantaneamente i topic ROS 2 (/cmd_vel, /odom, ecc.)
+    environment:
+      - ROS_DOMAIN_ID=0
+      - MCP_TRANSPORT=sse # Cambia il trasporto a Server-Sent Events per l'accesso di rete
+    command:
+      - bash
+      - -lc
+      - >-
+        source /opt/ros/$${ROS_DISTRO}/setup.bash &&
+        source /root/wisevision_ws/install/setup.bash &&
+        if [ -f /app/custom_msgs/install/setup.bash ]; then
+        source /app/custom_msgs/install/setup.bash;
+        fi &&
+        uv run mcp_ros_2_server --transport "$${MCP_TRANSPORT:-stdio}"
+    depends_on:
+      - robot_simulation
+    restart: unless-stopped

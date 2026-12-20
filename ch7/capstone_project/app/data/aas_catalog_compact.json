@@ -1,0 +1,358 @@
+{
+  "assetAdministrationShells": [
+    {
+      "modelType": "AssetAdministrationShell",
+      "id": "urn:acme:enterprise",
+      "idShort": "ACME_Company",
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "urn:acme:enterprise"
+      }
+    },
+    {
+      "modelType": "AssetAdministrationShell",
+      "id": "urn:acme:site:plant_1",
+      "idShort": "Plant_1",
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "urn:acme:site:plant_1"
+      }
+    },
+    {
+      "modelType": "AssetAdministrationShell",
+      "id": "urn:acme:area:line_1",
+      "idShort": "Line_1",
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "urn:acme:area:line_1"
+      }
+    },
+    {
+      "modelType": "AssetAdministrationShell",
+      "id": "urn:acme:eq:pump_1",
+      "idShort": "Pump_1",
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "urn:acme:eq:pump_1"
+      }
+    },
+    {
+      "modelType": "AssetAdministrationShell",
+      "id": "urn:acme:eq:pump_2",
+      "idShort": "Pump_2",
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "urn:acme:eq:pump_2"
+      }
+    },
+    {
+      "modelType": "AssetAdministrationShell",
+      "id": "urn:acme:eq:wind_turbine_1",
+      "idShort": "Wind_Turbine_1",
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "urn:acme:eq:wind_turbine_1"
+      }
+    }
+  ],
+
+  "assets": [
+    {
+      "assetId": "ACME_Company",
+      "assetLevel": "Enterprise",
+      "hierarchy": {
+        "children": [
+          "Plant_1"
+        ]
+      },
+      "identification": {
+        "name": "ACME Company"
+      }
+    },
+
+    {
+      "assetId": "Plant_1",
+      "assetLevel": "Site",
+      "hierarchy": {
+        "parent": "ACME_Company",
+        "children": [
+          "Line_1"
+        ]
+      },
+      "identification": {
+        "name": "Plant_1"
+      }
+    },
+
+    {
+      "assetId": "Line_1",
+      "assetLevel": "Area",
+      "hierarchy": {
+        "parent": "Plant_1",
+        "children": [
+          "Pump_1",
+          "Pump_2",
+          "Wind_Turbine_1"
+        ]
+      },
+      "identification": {
+        "name": "Line_1"
+      }
+    },
+
+    {
+      "assetId": "Pump_1",
+
+      "assetLevel": "Equipment",
+
+      "hierarchy": {
+        "parent": "Line_1",
+        "path": [
+          "ACME_Company",
+          "Plant_1",
+          "Line_1",
+          "Pump_1"
+        ]
+      },
+
+      "identification": {
+        "serialNumber": "ACME-PUMP_1-001",
+        "equipmentType": "CentrifugalPump"
+      },
+
+      "telemetryCatalog": {
+        "Temperature": {
+          "unit": "degC",
+          "datatype": "double",
+          "telemetryTag": "temperature"
+        },
+        "Pressure": {
+          "unit": "bar",
+          "datatype": "double",
+          "telemetryTag": "pressure"
+        },
+        "FlowRate": {
+          "unit": "m3/h",
+          "datatype": "double",
+          "telemetryTag": "flow_rate"
+        },
+        "RPM": {
+          "unit": "rpm",
+          "datatype": "double",
+          "telemetryTag": "rpm"
+        },
+        "Vibration": {
+          "unit": "mm/s",
+          "datatype": "double",
+          "telemetryTag": "vibration"
+        }
+      },
+
+      "operationalRules": {
+        "LowPressure": {
+          "value": 1.0,
+          "unit": "bar"
+        },
+        "HighPressure": {
+          "value": 4.0,
+          "unit": "bar"
+        }
+      },
+
+      "maintenance": {
+        "strategy": "Preventive",
+        "maintenanceIntervalDays": 180,
+        "nextPlannedMaintenance": "2027-01-15"
+      },
+
+      "digitalTwin": {
+        "twinId": "DT_PUMP_1",
+        "twinType": "DataDrivenTwin",
+        "twinVersion": "1.0",
+        "twinEndpoint": "http://twin-runtime:8080/pump_1",
+        "publishedVariables": [
+          "Temperature",
+          "Pressure",
+          "FlowRate",
+          "RPM",
+          "Vibration"
+        ]
+      },
+
+      "services": {
+        "liveDataEndpoint": "http://influxdb:8086",
+        "simulationEndpoint": "http://twin-runtime:8080/pump_1"
+      }
+    },
+
+    {
+      "assetId": "Pump_2",
+
+      "assetLevel": "Equipment",
+
+      "hierarchy": {
+        "parent": "Line_1",
+        "path": [
+          "ACME_Company",
+          "Plant_1",
+          "Line_1",
+          "Pump_2"
+        ]
+      },
+
+      "identification": {
+        "serialNumber": "ACME-PUMP_2-001",
+        "equipmentType": "CentrifugalPump"
+      },
+
+      "telemetryCatalog": {
+        "Temperature": {
+          "unit": "degC",
+          "datatype": "double",
+          "telemetryTag": "temperature"
+        },
+        "Pressure": {
+          "unit": "bar",
+          "datatype": "double",
+          "telemetryTag": "pressure"
+        },
+        "FlowRate": {
+          "unit": "m3/h",
+          "datatype": "double",
+          "telemetryTag": "flow_rate"
+        },
+        "RPM": {
+          "unit": "rpm",
+          "datatype": "double",
+          "telemetryTag": "rpm"
+        },
+        "Vibration": {
+          "unit": "mm/s",
+          "datatype": "double",
+          "telemetryTag": "vibration"
+        }
+      },
+
+      "operationalRules": {
+        "LowPressure": {
+          "value": 1.0,
+          "unit": "bar"
+        },
+        "HighPressure": {
+          "value": 4.0,
+          "unit": "bar"
+        }
+      },
+
+      "maintenance": {
+        "strategy": "Preventive",
+        "maintenanceIntervalDays": 180,
+        "nextPlannedMaintenance": "2027-01-15"
+      },
+
+      "digitalTwin": {
+        "twinId": "DT_PUMP_2",
+        "twinType": "AnomalyDetection",
+        "twinVersion": "0.0",
+        "twinEndpoint": "URL_TO_BE_DEFINED",
+        "publishedVariables": [
+          "Temperature",
+          "Pressure",
+          "FlowRate",
+          "RPM",
+          "Vibration"
+        ]
+      },
+
+      "services": {
+        "liveDataEndpoint": "http://influxdb:8086",
+        "simulationEndpoint": "http://twin-runtime:8080/pump_2"
+      }
+    },
+
+    {
+      "assetId": "Wind_Turbine_1",
+
+      "assetLevel": "Equipment",
+
+      "hierarchy": {
+        "parent": "Line_1",
+        "path": [
+          "ACME_Company",
+          "Plant_1",
+          "Line_1",
+          "Wind_Turbine_1"
+        ]
+      },
+
+      "identification": {
+        "serialNumber": "ACME-WIND-001",
+        "equipmentType": "WindTurbine"
+      },
+
+      "telemetryCatalog": {
+        "GeneratedPower": {
+          "unit": "kW",
+          "datatype": "double",
+          "telemetryTag": "generated_power"
+        },
+        "Speed": {
+          "unit": "rpm",
+          "datatype": "double",
+          "telemetryTag": "speed"
+        },
+        "WindSpeed": {
+          "unit": "m/s",
+          "datatype": "double",
+          "telemetryTag": "wind_speed"
+        },
+        "Vibration": {
+          "unit": "mm/s",
+          "datatype": "double",
+          "telemetryTag": "vibration"
+        },
+        "OilLevel": {
+          "unit": "%",
+          "datatype": "double",
+          "telemetryTag": "oil_level"
+        }
+      },
+
+      "operationalRules": {
+        "LowWindSpeed": {
+          "value": 3.0,
+          "unit": "m/s"
+        },
+        "HighWindSpeed": {
+          "value": 25.0,
+          "unit": "m/s"
+        }
+      },
+
+      "maintenance": {
+        "strategy": "Preventive",
+        "maintenanceIntervalDays": 180,
+        "nextPlannedMaintenance": "2027-01-15"
+      },
+
+      "digitalTwin": {
+        "twinId": "DT_WIND_TURBINE_1",
+        "twinType": "PhysicsBased",
+        "twinVersion": "1.0",
+        "twinEndpoint": "http://twin-runtime:8080/wind_turbine_1",
+        "publishedVariables": [
+          "GeneratedPower",
+          "Speed",
+          "WindSpeed",
+          "Vibration",
+          "OilLevel"
+        ]
+      },
+
+      "services": {
+        "liveDataEndpoint": "http://influxdb:8086",
+        "simulationEndpoint": "http://twin-runtime:8080/wind_turbine_1"
+      }
+    }
+  ]
+}

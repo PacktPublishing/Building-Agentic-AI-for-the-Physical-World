@@ -1,0 +1,1 @@
+"""Industrial pump telemetry demo."""

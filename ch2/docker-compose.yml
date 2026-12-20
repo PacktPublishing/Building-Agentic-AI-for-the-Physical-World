@@ -1,0 +1,20 @@
+services:
+  # -------------------------
+  # Jupyter Lab
+  # -------------------------
+  jupyter:
+    image: jupyter/pyspark-notebook:latest
+    container_name: jupyter-lab
+    environment:
+      JUPYTER_ENABLE_LAB: "yes"
+      GRANT_SUDO: "yes"
+      JUPYTER_TOKEN: password 
+    ports:
+      - "8888:8888"
+    volumes:
+      - .:/home/jovyan/work
+    networks:
+      - aiot_flow
+
+networks:
+  aiot_flow:

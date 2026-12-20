@@ -1,0 +1,106 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <world name="default">
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+    <include>
+      <uri>model://sun</uri>
+    </include>
+    <model name="simple_robot">
+      <static>true</static>
+      <pose>0 0 0.1 0 0 0</pose>
+      <link name="body">
+        <collision name="chassis">
+          <pose>0 0 0.12 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.42 0.28 0.12</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="chassis">
+          <pose>0 0 0.12 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.42 0.28 0.12</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.1 0.35 0.8 1</ambient>
+            <diffuse>0.15 0.5 0.95 1</diffuse>
+          </material>
+        </visual>
+        <collision name="left_wheel">
+          <pose>0 0.17 0 1.5708 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.1</radius>
+              <length>0.05</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="left_wheel">
+          <pose>0 0.17 0 1.5708 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.1</radius>
+              <length>0.05</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.08 0.08 0.08 1</ambient>
+            <diffuse>0.12 0.12 0.12 1</diffuse>
+          </material>
+        </visual>
+        <collision name="right_wheel">
+          <pose>0 -0.17 0 1.5708 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.1</radius>
+              <length>0.05</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="right_wheel">
+          <pose>0 -0.17 0 1.5708 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.1</radius>
+              <length>0.05</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.08 0.08 0.08 1</ambient>
+            <diffuse>0.12 0.12 0.12 1</diffuse>
+          </material>
+        </visual>
+        <visual name="sensor_mast">
+          <pose>0.12 0 0.24 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.025</radius>
+              <length>0.12</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.8 0.2 0.1 1</ambient>
+            <diffuse>0.95 0.3 0.15 1</diffuse>
+          </material>
+        </visual>
+        <visual name="sensor">
+          <pose>0.12 0 0.32 0 0 0</pose>
+          <geometry>
+            <sphere>
+              <radius>0.05</radius>
+            </sphere>
+          </geometry>
+          <material>
+            <ambient>0.9 0.15 0.1 1</ambient>
+            <diffuse>1 0.25 0.15 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>
