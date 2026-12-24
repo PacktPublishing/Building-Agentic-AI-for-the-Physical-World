@@ -11,6 +11,24 @@ from rca_tools import rank_failure_mode  # noqa: E402
 
 
 class RCAToolTests(unittest.TestCase):
+    def test_query_filters_equipment_type_without_asset_type_nodes(self) -> None:
+        graph = Mock()
+        graph.query.return_value = []
+
+        with patch("rca_tools._graph", return_value=graph):
+            rank_failure_mode.invoke(
+                {
+                    "telemetry_patterns": ["flow_rate:DROP"],
+                    "asset_type": "CentrifugalPump",
+                }
+            )
+
+        query = graph.query.call_args.args[0]
+        self.assertIn("failureMode.equipmentType = $asset_type", query)
+        self.assertIn("matchRel.measureTag", query)
+        self.assertNotIn("AssetType", query)
+        self.assertNotIn("APPLIES_TO", query)
+
     def test_ranks_by_fraction_of_matching_conditions(self) -> None:
         candidates = [
             {

@@ -85,6 +85,26 @@ class AASNeo4jImporter:
             REQUIRE s.id IS UNIQUE
             """,
             """
+            CREATE CONSTRAINT telemetry_pattern_id_unique IF NOT EXISTS
+            FOR (p:TelemetryPattern)
+            REQUIRE p.id IS UNIQUE
+            """,
+            """
+            CREATE CONSTRAINT failure_mode_id_unique IF NOT EXISTS
+            FOR (f:FailureMode)
+            REQUIRE f.id IS UNIQUE
+            """,
+            """
+            CREATE CONSTRAINT root_cause_id_unique IF NOT EXISTS
+            FOR (c:RootCause)
+            REQUIRE c.id IS UNIQUE
+            """,
+            """
+            CREATE CONSTRAINT action_id_unique IF NOT EXISTS
+            FOR (a:Action)
+            REQUIRE a.id IS UNIQUE
+            """,
+            """
             CREATE INDEX asset_level_index IF NOT EXISTS
             FOR (a:Asset)
             ON (a.assetLevel)
@@ -274,6 +294,92 @@ class AASNeo4jImporter:
             rows=rows,
             database_=self.database,
         )
+
+    # ------------------------------------------------------------------
+    # RCA ONTOLOGY
+    # ------------------------------------------------------------------
+
+    def import_telemetry_patterns(
+        self,
+        assets: list[dict[str, Any]],
+        asset_types: list[dict[str, Any]],
+    ) -> None:
+        rows = _build_telemetry_pattern_rows(assets, asset_types)
+
+        if not rows:
+            return
+
+        self.driver.execute_query(
+            """
+            UNWIND $rows AS row
+
+            MERGE (pattern:TelemetryPattern {id: row.id})
+
+            SET pattern.code = row.code,
+                pattern.measureTag = row.measureTag,
+                pattern.name = row.name,
+                pattern.description = row.description,
+                pattern.updatedAt = datetime()
+
+            WITH row, pattern
+            MATCH (measure:Measure)
+            WHERE measure.telemetryTag = row.measureTag
+            MERGE (measure)-[:HAS_PATTERN]->(pattern)
+            """,
+            rows=rows,
+            database_=self.database,
+        )
+
+    def import_rca_mappings(
+        self,
+        assets: list[dict[str, Any]],
+        asset_types: list[dict[str, Any]],
+    ) -> None:
+        mapping_rows, match_rows = _build_rca_import_rows(
+            assets,
+            asset_types,
+        )
+
+        if mapping_rows:
+            self.driver.execute_query(
+                """
+                UNWIND $rows AS row
+
+                MERGE (failureMode:FailureMode {id: row.failureModeId})
+                SET failureMode.code = row.failureModeId,
+                    failureMode.name = row.failureModeName,
+                    failureMode.description = row.failureModeDescription,
+                    failureMode.equipmentType = row.equipmentType
+
+                MERGE (rootCause:RootCause {id: row.rootCauseId})
+                SET rootCause.code = row.rootCauseId,
+                    rootCause.name = row.rootCauseName,
+                    rootCause.description = row.rootCauseDescription
+                MERGE (failureMode)-[:CAUSED_BY]->(rootCause)
+
+                MERGE (action:Action {id: row.actionId})
+                SET action.code = row.actionId,
+                    action.name = row.actionName,
+                    action.description = row.actionDescription
+                MERGE (rootCause)-[:RECOMMENDS_ACTION]->(action)
+                """,
+                rows=mapping_rows,
+                database_=self.database,
+            )
+
+        if match_rows:
+            self.driver.execute_query(
+                """
+                UNWIND $rows AS row
+
+                MATCH (pattern:TelemetryPattern {id: row.patternId})
+                MATCH (failureMode:FailureMode {id: row.failureModeId})
+                MERGE (pattern)-[matchRel:MATCHES]->(failureMode)
+                SET matchRel.measureTag = row.measureTag
+                """,
+                rows=match_rows,
+                database_=self.database,
+            )
 
     # ------------------------------------------------------------------
     # OPERATIONAL RULES
@@ -514,16 +620,25 @@ class AASNeo4jImporter:
 
     def import_document(self, document: dict[str, Any]) -> None:
         assets = document.get("assets")
+        asset_types = document.get("assetTypes", [])
 
         if not isinstance(assets, list):
             raise ValueError(
                 "The JSON must contain a top-level 'assets' array."
             )
+        if not isinstance(asset_types, list):
+            raise ValueError(
+                "The JSON 'assetTypes' field must be an array."
+            )
+
+        _build_rca_import_rows(assets, asset_types)
 
         self.create_constraints_and_indexes()
         self.import_assets(assets)
         self.import_hierarchy(assets)
         self.import_measures(assets)
+        self.import_telemetry_patterns(assets, asset_types)
+        self.import_rca_mappings(assets, asset_types)
         self.import_rules(assets)
         self.import_maintenance(assets)
         self.import_digital_twins(assets)
@@ -575,6 +690,139 @@ def require_string(
         )
 
     return value.strip()
+
+
+def _build_rca_import_rows(
+    assets: list[dict[str, Any]],
+    asset_types: list[dict[str, Any]],
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    telemetry_tags_by_type: dict[str, set[str]] = {}
+    for asset in assets:
+        identification = asset.get("identification", {})
+        if not isinstance(identification, dict):
+            raise ValueError("Each asset's 'identification' must be an object.")
+
+        equipment_type = identification.get("equipmentType")
+        if not isinstance(equipment_type, str) or not equipment_type.strip():
+            continue
+
+        tags = telemetry_tags_by_type.setdefault(equipment_type, set())
+        telemetry_catalog = asset.get("telemetryCatalog", {})
+        if not isinstance(telemetry_catalog, dict):
+            raise ValueError("Each asset's 'telemetryCatalog' must be an object.")
+        for measure in telemetry_catalog.values():
+            if not isinstance(measure, dict):
+                raise ValueError("Telemetry catalog entries must be objects.")
+            telemetry_tag = measure.get("telemetryTag")
+            if isinstance(telemetry_tag, str) and telemetry_tag.strip():
+                tags.add(telemetry_tag.strip())
+
+    mapping_rows = []
+    match_rows = []
+    for asset_type in asset_types:
+        if not isinstance(asset_type, dict):
+            raise ValueError("Each asset type must be an object.")
+
+        equipment_type = require_string(asset_type, "id")
+        mappings = asset_type.get("rcaMappings", [])
+        if not isinstance(mappings, list):
+            raise ValueError(
+                f"RCA mappings for {equipment_type!r} must be an array."
+            )
+
+        for mapping in mappings:
+            if not isinstance(mapping, dict):
+                raise ValueError("Each RCA mapping must be an object.")
+
+            failure_mode_id = require_string(mapping, "failureModeId")
+            failure_mode_name = require_string(mapping, "name")
+            failure_mode_description = require_string(mapping, "description")
+            measure_patterns = mapping.get("measurePatterns")
+            if not isinstance(measure_patterns, dict) or not measure_patterns:
+                raise ValueError(
+                    f"RCA mapping {failure_mode_id!r} must define measurePatterns."
+                )
+            root_cause = mapping.get("rootCause")
+            action = mapping.get("action")
+            if not isinstance(root_cause, dict) or not isinstance(action, dict):
+                raise ValueError(
+                    f"RCA mapping {failure_mode_id!r} requires a rootCause and action."
+                )
+
+            mapping_rows.append(
+                {
+                    "equipmentType": equipment_type,
+                    "failureModeId": failure_mode_id,
+                    "failureModeName": failure_mode_name,
+                    "failureModeDescription": failure_mode_description,
+                    "rootCauseId": require_string(root_cause, "id"),
+                    "rootCauseName": require_string(root_cause, "name"),
+                    "rootCauseDescription": require_string(
+                        root_cause,
+                        "description",
+                    ),
+                    "actionId": require_string(action, "id"),
+                    "actionName": require_string(action, "name"),
+                    "actionDescription": require_string(action, "description"),
+                }
+            )
+
+            supported_tags = telemetry_tags_by_type.get(equipment_type, set())
+            for measure_tag, patterns in measure_patterns.items():
+                if not isinstance(measure_tag, str) or not measure_tag.strip():
+                    raise ValueError(
+                        f"RCA mapping {failure_mode_id!r} has an invalid telemetryTag."
+                    )
+                measure_tag = measure_tag.strip()
+                if measure_tag not in supported_tags:
+                    raise ValueError(
+                        f"Unknown telemetryTag {measure_tag!r} for "
+                        f"equipmentType {equipment_type!r}."
+                    )
+                if not isinstance(patterns, list) or not patterns:
+                    raise ValueError(
+                        f"Patterns for telemetryTag {measure_tag!r} must be a non-empty array."
+                    )
+                for pattern_code in patterns:
+                    if not isinstance(pattern_code, str) or not pattern_code.strip():
+                        raise ValueError(
+                            f"RCA mapping {failure_mode_id!r} has an invalid pattern code."
+                        )
+                    pattern_code = pattern_code.strip()
+                    match_rows.append(
+                        {
+                            "failureModeId": failure_mode_id,
+                            "measureTag": measure_tag,
+                            "patternCode": pattern_code,
+                            "patternId": f"{measure_tag}:{pattern_code}",
+                        }
+                    )
+
+    return mapping_rows, match_rows
+
+
+def _build_telemetry_pattern_rows(
+    assets: list[dict[str, Any]],
+    asset_types: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    _, match_rows = _build_rca_import_rows(assets, asset_types)
+    patterns = {
+        (row["measureTag"], row["patternCode"])
+        for row in match_rows
+    }
+    return [
+        {
+            "id": f"{measure_tag}:{pattern_code}",
+            "measureTag": measure_tag,
+            "code": pattern_code,
+            "name": f"{measure_tag} {pattern_code.replace('_', ' ').lower()}",
+            "description": (
+                f"{pattern_code.replace('_', ' ').capitalize()} detected "
+                f"in {measure_tag} telemetry."
+            ),
+        }
+        for measure_tag, pattern_code in sorted(patterns)
+    ]
 
 
 def load_json(path: str | Path) -> dict[str, Any]:

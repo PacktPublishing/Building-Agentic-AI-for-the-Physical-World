@@ -354,5 +354,78 @@
         "simulationEndpoint": "http://twin-runtime:8080/wind_turbine_1"
       }
     }
+  ],
+  "assetTypes": [
+    {
+      "id": "CentrifugalPump",
+      "name": "Centrifugal pump",
+      "rcaMappings": [
+        {
+          "failureModeId": "CAVITATION",
+          "name": "Cavitation",
+          "description": "Unstable vapor-bubble formation and collapse caused by insufficient suction pressure or NPSH margin.",
+          "measurePatterns": {
+            "flow_rate": ["DROP"],
+            "pressure": ["DROP"],
+            "vibration": ["HIGH_NOISE"]
+          },
+          "rootCause": {
+            "id": "INSUFFICIENT_NPSH",
+            "name": "Insufficient NPSH margin",
+            "description": "Suction restriction, low source pressure, or elevated liquid temperature reduces the available NPSH."
+          },
+          "action": {
+            "id": "CHECK_NPSH_MARGIN",
+            "name": "Check suction conditions and NPSH margin",
+            "description": "Inspect inlet valves and filters, then compare NPSH available with NPSH required."
+          }
+        },
+        {
+          "failureModeId": "FLOW_DROP",
+          "name": "Flow drop",
+          "description": "Pump delivery falls while rotational speed remains stable.",
+          "measurePatterns": {
+            "flow_rate": ["DROP"],
+            "pressure": ["DROP"],
+            "rpm": ["STABLE"]
+          },
+          "rootCause": {
+            "id": "RESTRICTED_LIQUID_SUPPLY",
+            "name": "Restricted or interrupted liquid supply",
+            "description": "A blocked inlet, closed suction valve, or low source level restricts liquid supply."
+          },
+          "action": {
+            "id": "CHECK_LIQUID_SUPPLY",
+            "name": "Check liquid supply",
+            "description": "Verify source level, suction path, inlet filters, valve positions, and pressure readings."
+          }
+        }
+      ]
+    },
+    {
+      "id": "WindTurbine",
+      "name": "Wind turbine",
+      "rcaMappings": [
+        {
+          "failureModeId": "DRIVETRAIN_VIBRATION",
+          "name": "Excessive drivetrain vibration",
+          "description": "Drivetrain vibration is elevated alongside a drop in measured oil level.",
+          "measurePatterns": {
+            "vibration": ["HIGH_NOISE"],
+            "oil_level": ["DROP"]
+          },
+          "rootCause": {
+            "id": "POOR_LUBRICATION_PERFORMANCE",
+            "name": "Low or degraded lubricant performance",
+            "description": "Insufficient oil level, degraded lubricant, or a lubrication-circuit fault can increase drivetrain vibration."
+          },
+          "action": {
+            "id": "INSPECT_TURBINE_LUBRICATION",
+            "name": "Inspect turbine lubrication",
+            "description": "Check oil level and condition, inspect the lubrication circuit, and review vibration trends."
+          }
+        }
+      ]
+    }
   ]
 }

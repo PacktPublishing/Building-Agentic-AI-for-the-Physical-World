@@ -10,11 +10,10 @@ from asset_tools import _graph
 
 
 _FAILURE_MODE_QUERY = """
-MATCH (failureMode:FailureMode)-[:APPLIES_TO]->(assetType:AssetType)
-WHERE $asset_type IS NULL OR assetType.id = $asset_type
+MATCH (failureMode:FailureMode)
+WHERE $asset_type IS NULL OR failureMode.equipmentType = $asset_type
 OPTIONAL MATCH (pattern:TelemetryPattern)-[matchRel:MATCHES]->(failureMode)
-WHERE matchRel.assetType = assetType.id
-WITH failureMode, assetType,
+WITH failureMode,
      collect(DISTINCT CASE
          WHEN pattern IS NULL THEN null
          ELSE {
@@ -26,7 +25,7 @@ WITH failureMode, assetType,
 OPTIONAL MATCH (failureMode)-[:CAUSED_BY]->(rootCause:RootCause)
 OPTIONAL MATCH (rootCause)-[:RECOMMENDS_ACTION]->(action:Action)
 RETURN properties(failureMode) AS failureMode,
-       assetType.id AS assetType,
+failureMode.equipmentType AS assetType,
        conditions,
        collect(DISTINCT properties(rootCause)) AS rootCauses,
        collect(DISTINCT properties(action)) AS actions

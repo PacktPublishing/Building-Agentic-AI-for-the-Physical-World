@@ -148,33 +148,6 @@ services:
     networks:
       - aiot_flow
 
-  ollama:
-    image: ollama/ollama:latest
-    container_name: ollama
-    restart: unless-stopped
-    profiles:
-      - ollama
-    ports:
-      - "11434:11434"
-    volumes:
-      - ollama-data:/root/.ollama
-    deploy:
-      resources:
-        reservations:
-          devices:
-            - driver: nvidia
-              count: all
-              capabilities: [gpu]
-    entrypoint: >
-      sh -c "
-      ollama serve &
-      sleep 10 &&
-      ollama pull functiongemma:latest &&
-      wait
-      "
-    networks:
-      - aiot_flow
-
 volumes:
   influxdb-data:
   neo4j_data:
@@ -183,7 +156,6 @@ volumes:
   neo4j_import:
 
   redis-data:
-  ollama-data:
 
 networks:
   aiot_flow:

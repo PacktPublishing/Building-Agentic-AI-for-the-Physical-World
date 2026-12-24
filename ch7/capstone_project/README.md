@@ -110,12 +110,21 @@ The MQTT topic is the UNS path `acme/plant_1/line_1/pump_1/telemetry`.
 
 ## IEC 63278 (AAS) catalog JSON
 
-The project can also generate a machine-readable asset catalog in IEC 63278 (AAS) format and import it directly into Neo4j.
+The machine-readable IEC 63278 (AAS) catalog also contains the `assetTypes`
+RCA mappings. The importer creates `AssetType`, `TelemetryPattern`,
+`FailureMode`, `RootCause`, and `Action` nodes and the relationships queried by
+[`rca_tools.py`](../rca_tools.py). Its `MERGE` statements make repeated imports
+idempotent.
 
 ```bash
-cd ch1/aiot_flow
+cd ch7/capstone_project
 python3 -m app.import_aas_to_neo4j app/data/aas_catalog_compact.json
 ```
+
+The same import runs automatically as the `aas-importer` service during
+`docker compose up --build`.
+For a manual Cypher import, first load the AAS assets and measures, then run
+[`rca_ontology.cypher`](./rca_ontology.cypher) in Neo4j Browser.
 
 
 ## Run
@@ -123,7 +132,6 @@ python3 -m app.import_aas_to_neo4j app/data/aas_catalog_compact.json
 From this directory:
 
 ```bash
-cd ch1/aiot_flow
 docker compose up --build
 ```
 
@@ -142,11 +150,40 @@ To clean up
 docker compose down -v --rmi all --remove-orphans
 ```
 
-## Wind turbine digital twin
+# RCA Ontology Based
 
-`app/wind_turbine_digital_twin.py` estimates generated power using
-`P = 0.5 * air_density * swept_area * wind_speed^3 * power_coefficient * efficiency`,
-bounded by cut-in/cut-out speed and rated power. Its generic 2 MW defaults are
-demonstration assumptions; replace them with the turbine datasheet or measured
-power curve for operational use. The result includes generated power and its
-ratio to rated power.
+
+equipmentType -> telemetryTag -> TelemetryPattern → FailureMode → RootCause → Action
+
+
+The pattern engine classifies numeric telemetry sequences into semantic labels:
+
+| Pattern Category | Code Identifier | Example interpretation |
+| :--- | :--- | :--- |
+| Transient | `STEP_CHANGE`, `DROP`, `RISE` | Sudden or substantial level shift |
+| Transient | `SPIKE` | Short-duration extreme outlier |
+| Trend | `GRADUAL_DRIFT` | Sustained statistically significant trend |
+| Variability | `HIGH_NOISE` | High variability relative to the signal level |
+| Signal quality | `FLATLINE` | Signal has negligible variation |
+| Frequency | `OSCILLATION` | Dominant periodic component |
+| Range | `SATURATION` | Repeated values at an observed maximum or minimum |
+| Baseline | `STABLE` | No specific abnormal pattern was detected |
+
+The AAS catalog defines `Pump_1` and `Pump_2` as `CentrifugalPump`, and
+`Wind_Turbine_1` as `WindTurbine`. The following three RCA paths use only
+telemetry tags present in that catalog. Pattern evidence indicates a candidate
+cause and should be confirmed before taking corrective action.
+
+| equipmentType (equipment) | TelemetryTag (TelemetryPattern) | FailureMode | RootCause | Action |
+| :--- | :--- | :--- | :--- | :--- |
+| `CentrifugalPump` (`Pump_1`, `Pump_2`) | `flow_rate:DROP`, `pressure:DROP`, `vibration:HIGH_NOISE` | Cavitation | Insufficient NPSH margin, often due to restricted suction or elevated fluid temperature | Check suction conditions and NPSH available vs. required; inspect inlet filters and valves. |
+| `CentrifugalPump` (`Pump_1`, `Pump_2`) | `flow_rate:DROP`, `pressure:DROP`, `rpm:STABLE` | Flow drop | Restricted or interrupted liquid supply, such as a blocked inlet, closed valve, or low source level | Verify source level, suction path, valves, and pressure readings; distinguish from cavitation before intervention. |
+| `WindTurbine` (`Wind_Turbine_1`) | `vibration:HIGH_NOISE`, `oil_level:DROP` | Excessive drivetrain vibration associated with poor lubrication performance | Low or degraded lubricant, or a fault in the lubrication circuit | Check oil level and condition, inspect the lubrication circuit, and review vibration trends. |
+
+The wind-turbine catalog provides `oil_level`, not a direct oil-quality or
+viscosity measurement. Confirm lubricant degradation with an oil inspection or
+analysis rather than inferring it from vibration and level alone.
+
+The [pump RCA notebook](../A_rca_agent_with_langgraph.ipynb) reads the pump's
+`equipmentType` from Neo4j and uses synthetic flow and pressure drops to
+exercise the `Flow drop` mapping.
